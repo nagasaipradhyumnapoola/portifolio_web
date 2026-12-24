@@ -1,6 +1,8 @@
 # Naga Sai Pradhyumna Poola — Portfolio
 
-A five-chapter interactive portfolio about AI memory systems, quant engineering, and selected work. The site uses an original pixel-art opening scene, code-rendered project diagrams, purposeful chapter transitions, and a responsive static build.
+An interactive personal portfolio presenting my work in AI systems, quantitative engineering and software development through five chapters.
+
+The website combines a pixel-art introduction, project explanations and responsive scroll-driven storytelling.
 
 ## Local preview
 
